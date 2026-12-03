@@ -43,6 +43,19 @@ class MonerooTest extends TestCase
     }
 
     /**
+     * Moneroo::__construct() should throw an InvalidPayloadException when the secret key is not a string.
+     */
+    #[Test]
+    public function moneroo_class_throws_exception_when_secret_key_is_not_a_string(): void
+    {
+        $this->expectException(InvalidPayloadException::class);
+
+        Config::set('moneroo.secretKey', ['not-a-string']);
+
+        new Moneroo();
+    }
+
+    /**
      * Moneroo::validateData() should validate the provided data according to the provided rules.
      */
     #[Test]

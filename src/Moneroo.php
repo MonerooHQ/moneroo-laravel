@@ -22,15 +22,17 @@ class Moneroo
 
     public function __construct()
     {
-        $this->secretKey = config('moneroo.secretKey');
+        $secretKey = config('moneroo.secretKey');
+
+        if (empty($secretKey) || ! is_string($secretKey)) {
+            throw new InvalidPayloadException('Moneroo secret key is not set or not a string.');
+        }
+
+        $this->secretKey = $secretKey;
 
         $this->baseUrl = config('moneroo.devMode') === true
             ? config('moneroo.devBaseUrl')
             : Config::BASE_URL;
-
-        if (empty($this->secretKey) || ! is_string($this->secretKey)) {
-            throw new InvalidPayloadException('Moneroo secret key is not set or not a string.');
-        }
     }
 
     /**
