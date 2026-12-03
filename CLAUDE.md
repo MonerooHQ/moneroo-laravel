@@ -119,3 +119,7 @@ Before running `git push`:
 4. Commits are signed if the target is `main`.
 
 If any check fails, fix it locally rather than letting the server reject the push.
+
+## Releases
+
+Releases are automated by release-please (`.github/workflows/release-please.yml`). Every push to `main` updates a release PR from the Conventional Commits since the last tag; merging that PR bumps `CHANGELOG.md`, `.release-please-manifest.json` and `Config::VERSION`, then tags and publishes the GitHub release, which Packagist picks up. Do not tag by hand. Before 1.0.0, breaking changes bump the minor version and features bump the patch version.

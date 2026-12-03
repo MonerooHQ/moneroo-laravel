@@ -7,7 +7,7 @@ final class Config
     /**
      * The version of the package.
      */
-    public const VERSION = 'v0.1.2';
+    public const VERSION = '0.3.0'; // x-release-please-version
 
     /**
      * The base URL of the API.
