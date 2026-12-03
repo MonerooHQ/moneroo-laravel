@@ -2,6 +2,25 @@
 
 All notable changes to `moneroo-laravel` will be documented in this file.
 
+## 0.3.0 - 2026-12-03
+
+### Added
+- Laravel 13 support (PHP 8.3+)
+- PHP 8.4 in the CI test matrix
+
+### Removed
+- **Breaking:** dropped Laravel 9, 10 and 11 support. Supported versions are now Laravel 12 and 13.
+- **Breaking:** dropped PHP 8.1 support. PHP 8.2 is now the minimum (8.3 for Laravel 13).
+
+### Changed
+- `illuminate/contracts` is now `^12.0 || ^13.0`
+- Dev dependencies narrowed to Testbench 10-11, PHPUnit 11.5-12, Larastan 3, Collision 8 and PHPStan extensions 2
+- CI matrix tests PHP 8.2-8.4 against Laravel 12 and 13; code style and PHPStan run on PHP 8.4
+
+### Fixed
+- CI failing on every workflow: Laravel 9 and 10 can no longer be installed because Composer blocks them for security advisories
+- A non-string `moneroo.secretKey` raised a `TypeError` instead of `InvalidPayloadException`
+
 ## 0.2.0 - 2025-11-25
 
 ### Added

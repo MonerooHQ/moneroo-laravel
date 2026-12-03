@@ -28,8 +28,8 @@
 </div>
 
 ## Requirements
-Laravel 9 and later.
-PHP Requirements: PHP 8.1 and later. (Not tested on PHP 8.0, but it should work)
+Laravel 12 and 13.
+PHP Requirements: PHP 8.2 and later (PHP 8.3 and later for Laravel 13).
 
 For PHP 7.4 and 8.0 or Laravel 8 and below , please use the [moneroo-php](http://github.com/monerooHQ/moneroo-php) package.
 
