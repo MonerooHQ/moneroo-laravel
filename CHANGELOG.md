@@ -2,7 +2,7 @@
 
 All notable changes to `moneroo-laravel` will be documented in this file.
 
-## 0.3.0 - Unreleased
+## 0.3.0 - 2026-12-03
 
 ### Added
 - Laravel 13 support (PHP 8.3+)
