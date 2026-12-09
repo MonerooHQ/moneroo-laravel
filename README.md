@@ -69,6 +69,16 @@ Laravel .env file is ignored by Git, which makes it a good place to store sensit
 
 See the Laravel SDK [documentation](https://docs.moneroo.io/).
 
+## Laravel Boost
+
+This package ships [Laravel Boost](https://laravel.com/docs/12.x/boost) AI guidelines and an agent skill. They are installed automatically when you run:
+
+```bash
+php artisan boost:install
+```
+
+The guidelines live in `resources/boost/guidelines/core.blade.php` and the skill in `resources/boost/skills/moneroo-development/SKILL.md`.
+
 ## Development
 
 1- Perform the tests
